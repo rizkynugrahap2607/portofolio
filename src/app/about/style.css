@@ -1,0 +1,87 @@
+.about-container {
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1000px;
+  gap: 40px;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* Kiri: Gambar */
+.about-image {
+  position: relative;
+}
+
+.image-frame {
+  position: relative;
+  background-color: #000;
+  width: 350px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-frame::after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 40px;
+  height: 40px;
+  background-color: #ffea00;
+  border-radius: 50%;
+}
+
+.profile-photo {
+  filter: grayscale(100%);
+  width: 320px;
+  height: auto;
+}
+
+/* Kanan: Teks */
+.about-text {
+  max-width: 500px;
+  color: #222;
+}
+
+.about-text .intro {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.about-text .hello {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.about-text .dot {
+  color: #ffea00;
+}
+
+.about-text p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
