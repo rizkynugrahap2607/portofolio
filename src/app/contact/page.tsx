@@ -16,7 +16,7 @@ export default function ContactPage() {
   }
 
   const validateForm = () => {
-    let newErrors: { [key: string]: string } = {}
+    const newErrors: { [key: string]: string } = {}
 
     if (!formData.name.trim()) newErrors.name = 'Nama wajib diisi.'
     if (!formData.email.trim()) {
